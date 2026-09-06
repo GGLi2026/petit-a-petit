@@ -180,9 +180,9 @@ h1{font-family:'Lora',serif;font-size:25px;color:var(--text);font-weight:600;lin
   <div class="ob-title">Petit à Petit</div>
   <div class="ob-sub">Comprendre ce qui se passe<br>en lui — et en toi.</div>
   <div class="ob-features">
-    <div class="ob-feat"><div class="ob-feat-icon">🧠</div><div class="ob-feat-text">25 entrées sur le développement de ton bébé, ancrées dans la recherche scientifique</div></div>
+    <div class="ob-feat"><div class="ob-feat-icon">🧠</div><div class="ob-feat-text">37 entrées sur le développement de ton bébé, ancrées dans la recherche scientifique</div></div>
     <div class="ob-feat"><div class="ob-feat-icon">✳</div><div class="ob-feat-text">8 activités avec du matériel du quotidien, inspirées de Pikler et Montessori</div></div>
-    <div class="ob-feat"><div class="ob-feat-icon">🌿</div><div class="ob-feat-text">4 entrées sur la matrescence, la patrescence et ce que tu traverses toi aussi</div></div>
+    <div class="ob-feat"><div class="ob-feat-icon">🌿</div><div class="ob-feat-text">Entrées sur la matrescence, la patrescence, les émotions parentales et ce que tu traverses</div></div>
     <div class="ob-feat"><div class="ob-feat-icon">🌍</div><div class="ob-feat-text">Perspectives culturelles et historiques sur chaque grand sujet</div></div>
   </div>
   <button class="ob-btn" onclick="finishOnboard()">Commencer →</button>
@@ -192,7 +192,7 @@ h1{font-family:'Lora',serif;font-size:25px;color:var(--text);font-weight:600;lin
 <!-- PIN -->
 <div id="pin-screen" class="screen active">
   <div class="pin-logo">Petit à Petit</div>
-  <div class="pin-sub">Développement · 9 mois</div>
+  <div class="pin-sub">Développement · 0 – 18 mois</div>
   <div class="pin-dots" id="pdots">
     <div class="pin-dot" id="d0"></div><div class="pin-dot" id="d1"></div>
     <div class="pin-dot" id="d2"></div><div class="pin-dot" id="d3"></div>
@@ -232,6 +232,10 @@ h1{font-family:'Lora',serif;font-size:25px;color:var(--text);font-weight:600;lin
     <button class="obs-btn" onclick="openEntry(10)"><span class="obs-arrow">→</span>Il pointe pour partager</button>
     <button class="obs-btn" onclick="openEntry(14)"><span class="obs-arrow">→</span>Il se réveille souvent la nuit</button>
     <button class="obs-btn" onclick="openEntry(25)"><span class="obs-arrow">→</span>Il a peur quand quelqu'un s'approche</button>
+    <button class="obs-btn" onclick="openEntry(37)"><span class="obs-arrow">→</span>Il fait ses premiers pas et tombe souvent</button>
+    <button class="obs-btn" onclick="openEntry(40)"><span class="obs-arrow">→</span>Il pleure quand je le dépose à la crèche</button>
+    <button class="obs-btn" onclick="openEntry(41)"><span class="obs-arrow">→</span>Il fait des crises de frustration intenses</button>
+    <button class="obs-btn" onclick="openEntry(43)"><span class="obs-arrow">→</span>Il dit non à tout</button>
     <button class="obs-btn" onclick="openEntry(34)"><span class="obs-arrow">→</span>Le bébé crie quand je m'occupe d'autre chose</button>
     <button class="obs-btn" onclick="openEntry(35)"><span class="obs-arrow">→</span>Le bébé est très attaché à son doudou</button>
     <button class="obs-btn" onclick="openEntry(27)"><span class="obs-arrow">→</span>Je me demande si je stimule trop</button>
@@ -264,7 +268,7 @@ h1{font-family:'Lora',serif;font-size:25px;color:var(--text);font-weight:600;lin
       <span style="font-size:20px">🗺️</span>
       <div>
         <div style="font-size:13px;font-weight:500;color:var(--text)">Vue d'ensemble</div>
-        <div style="font-size:12px;color:var(--muted);margin-top:2px">Toutes les compétences 9–12 mois →</div>
+        <div style="font-size:12px;color:var(--muted);margin-top:2px">Vue d'ensemble du développement →</div>
       </div>
     </button>
   </div>
@@ -603,6 +607,115 @@ const ENTRIES=[
     action:'Ce soir, 10 minutes d\'observation pure. Pose le b\u00e9b\u00e9 dans un espace s\u00fbr. Assieds-toi \u00e0 distance. Identifie dans quel \u00e9tat de conscience il se trouve. Note quand l\'\u00e9veil calme appara\u00eet \u2014 m\u00eame quelques secondes. Ne fais rien d\'autre.',
     coParent:'Est-ce que vous regardez le b\u00e9b\u00e9 de la m\u00eame fa\u00e7on \u2014 ou chacun voit des choses diff\u00e9rentes ? Comparer vos observations sans chercher \u00e0 avoir raison est une des conversations les plus utiles.',
     sources:['Brazelton \u2014 NBAS (1973)','Pikler','Gerber \u2014 RIE','Na\u00eetre et Grandir \u2014 d\u00e9veloppement global']},
+
+  {id:37,day:0,domain:'moteur',filter:'moteur-globale',
+    title:'Il marche \u2014 et tombe. C\'est fait expr\u00e8s.',
+    teaser:'Les premiers pas ne sont pas un jalon \u00e0 atteindre. Ils sont un processus d\'apprentissage dont la chute est le m\u00e9canisme central.',
+    range:'11\u201315 mois',
+    observation:'Le b\u00e9b\u00e9 fait ses premiers pas. Il tombe. Il se rel\u00e8ve et recommence. Il ne semble pas d\u00e9courag\u00e9 par les chutes \u2014 au contraire, il y a quelque chose qui ressemble \u00e0 de la d\u00e9termination. Et parfois tu as envie de retenir, de poser une main, d\'amortir.',
+    understanding:[
+      'Karen Adolph, chercheuse \u00e0 NYU sp\u00e9cialis\u00e9e en d\u00e9veloppement moteur, a montr\u00e9 que les b\u00e9b\u00e9s qui apprennent \u00e0 marcher tombent en moyenne 17 fois par heure. Et qu\'ils apprennent pr\u00e9cis\u00e9ment de chaque chute \u2014 en ajustant leur posture, leur vitesse, leur fa\u00e7on de n\u00e9gocier les obstacles.',
+      'Ce qui est contre-intuitif : les b\u00e9b\u00e9s qui tombent le plus apprennent le plus vite. La chute n\'est pas un \u00e9chec de la marche. Elle est le m\u00e9canisme d\'apprentissage de la marche. Chaque fois qu\'un adulte attrape le b\u00e9b\u00e9 avant qu\'il tombe, il l\'emp\u00eache de recevoir le retour sensoriel dont il a besoin pour calibrer son \u00e9quilibre.',
+      'La marche r\u00e9organise aussi toute la cognition. Adele Diamond a montr\u00e9 que l\'acc\u00e8s \u00e0 la verticalit\u00e9 et \u00e0 la locomotion autonome d\u00e9clenche une r\u00e9organisation de la compr\u00e9hension de l\'espace, de la perspective, et de la permanence des objets. Le b\u00e9b\u00e9 qui marche voit le monde diff\u00e9remment \u2014 litt\u00e9ralement.'
+    ],
+    highlight:'La chute fait partie de la marche. Ce n\'est pas un accident \u00e0 \u00e9viter \u2014 c\'est un retour d\'information \u00e0 int\u00e9grer. L\'adulte qui attrape le b\u00e9b\u00e9 avant chaque chute ne le prot\u00e8ge pas. Il lui retire une le\u00e7on.',
+    cultural:{label:'\u00c0 travers les cultures',text:'Dans de nombreuses cultures traditionnelles, les b\u00e9b\u00e9s apprennent \u00e0 marcher sur des terrains naturels vari\u00e9s \u2014 terre, herbe, sable, pierres \u2014 qui offrent une richesse proprioceptive que les sols lisses domestiques ne reproduisent pas. Les recherches comparatives montrent que les b\u00e9b\u00e9s \u00e9lev\u00e9s sur des surfaces vari\u00e9es d\u00e9veloppent un \u00e9quilibre plus robuste. Quelques minutes par jour sur une surface diff\u00e9rente enrichissent l\'apprentissage.'},
+    action:'La prochaine fois que le b\u00e9b\u00e9 vacille, retiens ton geste. Observe ce qu\'il fait pour se r\u00e9\u00e9quilibrer. Si la chute est in\u00e9vitable et l\'environnement s\u00fbr, laisse-le tomber et observe sa r\u00e9action avant d\'intervenir.',
+    coParent:'Est-ce qu\'on a le m\u00eame seuil d\'intervention face aux chutes \u2014 ou l\'un de nous prot\u00e8ge plus que l\'autre ?',
+    sources:['Karen Adolph \u2014 d\u00e9veloppement moteur (NYU)','Adele Diamond \u2014 cognition et motricité','Pikler']},
+
+  {id:38,day:0,domain:'socio',filter:'socio',
+    title:'Quand le b\u00e9b\u00e9 se fait mal \u2014 la r\u00e9ponse qui compte',
+    teaser:'Ta r\u00e9action \u00e0 la douleur physique du b\u00e9b\u00e9 lui apprend ce que la douleur signifie. Ni panique, ni minimisation \u2014 la troisi\u00e8me voie.',
+    range:'12\u201324 mois',
+    observation:'Le b\u00e9b\u00e9 tombe, se cogne, se fait mal. Il te regarde \u2014 et selon ce qu\'il voit sur ton visage, il \u00e9clate en sanglots ou reprend son activit\u00e9. Tu as parfois l\'impression que ta r\u00e9action fait la douleur autant que le choc lui-m\u00eame.',
+    understanding:[
+      'La r\u00e9f\u00e9renciation sociale s\'applique directement ici : avant de d\u00e9cider comment r\u00e9agir \u00e0 une douleur physique, le b\u00e9b\u00e9 lit le visage du parent. Cette lecture est automatique et rapide \u2014 elle pr\u00e9c\u00e8de souvent la douleur per\u00e7ue elle-m\u00eame.',
+      'La r\u00e9ponse catastrophisante (visage de panique, course vers l\'enfant) amplifie la douleur per\u00e7ue et renforce l\'association douleur-d\u00e9tresse. La r\u00e9ponse minimisante ("c\'est rien, t\'as rien") invalide l\'exp\u00e9rience de l\'enfant et l\'emp\u00eache de calibrer ses propres signaux corporels.',
+      'Gerber et le RIE proposent une troisi\u00e8me voie : la r\u00e9ponse calme et pr\u00e9sente. Ni panique ni minimisation. Reconna\u00eetre ce qui s\'est pass\u00e9, nommer sobrement, rester disponible sans dramatiser. Tu es tomb\u00e9. Tu t\'es cogn\u00e9 la t\u00eate. Je suis l\u00e0.'
+    ],
+    highlight:'Ta r\u00e9action \u00e0 la douleur physique du b\u00e9b\u00e9 lui apprend ce que la douleur signifie. Une r\u00e9ponse calme et pr\u00e9sente lui apprend que la douleur est une information g\u00e9rable \u2014 pas une catastrophe. C\'est un apprentissage qui durera toute sa vie.',
+    action:'La prochaine fois que le b\u00e9b\u00e9 se cogne : inspire avant d\'agir. Observe d\'abord ce que fait le b\u00e9b\u00e9. S\'il regarde vers toi, r\u00e9ponds avec un visage calme et une phrase simple. Observe ce qui se passe ensuite.',
+    coParent:'Est-ce qu\'on r\u00e9agit de la m\u00eame fa\u00e7on aux chutes et aux bobos \u2014 ou l\'un de nous dramatise plus que l\'autre ?',
+    sources:['Gerber \u2014 RIE','R\u00e9f\u00e9renciation sociale \u2014 Sorce & Emde','Ellen Sandseter \u2014 jeu risqu\u00e9']},
+
+  {id:39,day:0,domain:'socio',filter:'socio',
+    title:'Il refuse de s\'habiller. Ce n\'est pas de l\'opposition.',
+    teaser:'La r\u00e9sistance aux transitions est un ph\u00e9nom\u00e8ne d\u00e9veloppement al document\u00e9 \u00e0 cet \u00e2ge. Pas de la mauvaise volont\u00e9 \u2014 de la neurologie.',
+    range:'12\u201424 mois',
+    observation:'Tu dois habiller le b\u00e9b\u00e9 pour partir. Il joue. Tu l\'approches avec les v\u00eatements. Il se tortille, proteste, pleure. La transition prend cinq fois plus de temps que pr\u00e9vu. Et \u00e7a recommence demain matin.',
+    understanding:[
+      'Ce n\'est pas de l\'opposition \u00e0 proprement parler. C\'est de la r\u00e9sistance aux transitions \u2014 un ph\u00e9nom\u00e8ne d\u00e9veloppemental universel \u00e0 cet \u00e2ge. Le b\u00e9b\u00e9 vit dans le pr\u00e9sent imm\u00e9diat. Il n\'a pas encore la capacit\u00e9 de repr\u00e9sentation temporelle qui lui permettrait de comprendre dans dix minutes on sera partis et tu joueras \u00e0 la cr\u00e8che.',
+      'Stuart Shanker, dans ses travaux sur la self-r\u00e9gulation : les transitions sont intrins\u00e8quement co\u00fbteuses sur le plan cognitif et \u00e9motionnel. Un b\u00e9b\u00e9 fatigu\u00e9, affam\u00e9, ou d\u00e9j\u00e0 en d\u00e9ficit de r\u00e9gulation aura une r\u00e9sistance aux transitions beaucoup plus intense. La cause de la crise du matin n\'est souvent pas l\'habillage \u2014 c\'est l\'\u00e9tat de r\u00e9gulation avant l\'habillage.',
+      'Gerber proposait d\'annoncer la transition avant qu\'elle arrive. Pas "on y va" au moment de partir \u2014 mais "dans deux minutes on va s\'habiller", r\u00e9p\u00e9t\u00e9, coh\u00e9rent. Donner au b\u00e9b\u00e9 un micro-choix dans la transition ("ce t-shirt ou celui-l\u00e0 ?") transforme une imposition en participation.'
+    ],
+    highlight:'Le b\u00e9b\u00e9 qui r\u00e9siste \u00e0 l\'habillage ne refuse pas de se v\u00eatir. Il refuse d\'interrompre ce qu\'il fait. C\'est une priorit\u00e9 d\u00e9veloppementale normale \u2014 le jeu en cours est son travail. La solution n\'est pas de forcer plus efficacement. C\'est de rendre la transition moins abrupte.',
+    cultural:{label:'\u00c0 travers les cultures',text:'La famille nucl\u00e9aire contemporaine cr\u00e9e des espaces s\u00e9par\u00e9s pour l\'enfant \u2014 chambre, coin jeux, activit\u00e9s \u2014 qui rendent chaque transition plus perceptible et plus co\u00fbteuse. Dans les cultures o\u00f9 l\'enfant est int\u00e9gr\u00e9 dans le rythme adulte d\u00e8s le plus jeune \u00e2ge, les transitions sont moins abruptes parce qu\'elles sont continues. Le moment de s\'habiller n\'est pas une rupture \u2014 c\'est une \u00e9tape parmi d\'autres dans un continuum.'},
+    action:'Demain matin, annonce l\'habillage 2 minutes avant de commencer. "Dans un moment on va s\'habiller." Pas d\'attente de r\u00e9ponse. Juste nommer ce qui va venir. Observe si \u00e7a change quelque chose \u00e0 l\'intensit\u00e9 de la r\u00e9sistance.',
+    coParent:'Est-ce qu\'on a des strat\u00e9gies diff\u00e9rentes pour les transitions difficiles \u2014 et est-ce qu\'on se les partage ?',
+    sources:['Stuart Shanker \u2014 Self-Reg','Gerber \u2014 RIE','Ross Greene']},
+
+  {id:40,day:0,domain:'socio',filter:'socio',
+    title:'Il pleure \u00e0 la cr\u00e8che \u2014 et arr\u00eate d\u00e8s que tu pars',
+    teaser:'Les pleurs au d\u00e9p\u00f4t sont un bon signe. L\'absence totale de pleurs m\u00e9rite davantage d\'attention que leur pr\u00e9sence.',
+    range:'6\u201424 mois',
+    observation:'Le matin \u00e0 la cr\u00e8che, le b\u00e9b\u00e9 pleure au moment de la s\u00e9paration. Tu pars le c\u0153ur serr\u00e9. Et une heure plus tard, on te dit qu\'il joue normalement. Tu ne sais pas si c\'est un bon signe ou un mauvais signe.',
+    understanding:[
+      'C\'est un bon signe. Les pleurs au moment de la s\u00e9paration \u2014 et leur arr\u00eat rapide apr\u00e8s \u2014 sont le signe d\'un attachement s\u00e9cure qui fonctionne correctement. Un enfant avec un attachement s\u00e9cure a int\u00e9gr\u00e9 que le parent est une base de s\u00e9curit\u00e9 fiable. Quand cette base dispara\u00eet, il signale sa d\u00e9tresse. Mais parce qu\'il a aussi appris que les s\u00e9parations sont temporaires, il peut r\u00e9activer d\'autres ressources.',
+      'Un enfant qui ne pleure pas du tout \u00e0 la s\u00e9paration peut signaler un attachement \u00e9vitant \u2014 il a appris que signaler sa d\u00e9tresse ne produit pas de r\u00e9ponse fiable, et il a cess\u00e9 de signaler. \u00c7a ne veut pas dire qu\'il souffre moins.',
+      'Les recherches sur l\'adaptation en cr\u00e8che montrent que la qualit\u00e9 de la transition d\u00e9pend de deux facteurs : la coh\u00e9rence du rituel de s\u00e9paration, et la qualit\u00e9 de l\'attachement avec la professionnelle r\u00e9f\u00e9rente.'
+    ],
+    highlight:'Les pleurs au d\u00e9p\u00f4t sont de la communication \u2014 le b\u00e9b\u00e9 dit qu\'il remarque ton d\u00e9part, qu\'il tient \u00e0 toi, et qu\'il a besoin de temps pour activer d\'autres ressources. L\'absence totale de pleurs m\u00e9rite davantage d\'attention que leur pr\u00e9sence.',
+    cultural:{label:'\u00c0 travers les cultures',text:'La cr\u00e8che professionnelle est une invention historique r\u00e9cente. Dans la plupart des cultures humaines, les jeunes enfants \u00e9taient pris en charge dans le cadre de la vie communautaire ordinaire \u2014 par des alloparents dans les espaces de vie partag\u00e9s. La cr\u00e8che est une solution contemporaine \u00e0 un probl\u00e8me contemporain \u2014 la disparition des r\u00e9seaux de soin informels. Elle peut tr\u00e8s bien fonctionner, mais elle repose enti\u00e8rement sur la qualit\u00e9 des relations que les professionnels construisent avec chaque enfant.'},
+    action:'Observe demain matin : est-ce que ton rituel de s\u00e9paration est coh\u00e9rent ? La m\u00eame dur\u00e9e, la m\u00eame phrase, le m\u00eame geste ? Si non, essaie de le stabiliser cette semaine.',
+    coParent:'Est-ce que vous avez le m\u00eame rituel de s\u00e9paration \u00e0 la cr\u00e8che \u2014 ou chacun fait diff\u00e9remment ? \u00c7a vaut la peine de l\'aligner.',
+    sources:['Bowlby \u2014 attachement','Ainsworth \u2014 attachement s\u00e9cure','Peter Fonagy \u2014 adaptation en cr\u00e8che']},
+
+  {id:41,day:0,domain:'cognitif',filter:'cognitif',
+    title:'La frustration est structurelle \u00e0 cet \u00e2ge',
+    teaser:'La frustration \u00e0 12-18 mois vient de l\'\u00e9cart entre ce que le b\u00e9b\u00e9 veut et ce qu\'il peut. Ce n\'est pas de la manipulation \u2014 c\'est de la neurologie.',
+    range:'12\u201424 mois',
+    observation:'Le b\u00e9b\u00e9 veut quelque chose qu\'il ne peut pas atteindre. Il veut faire quelque chose qu\'il ne sait pas encore faire. Il veut communiquer quelque chose qu\'il ne peut pas encore dire. Il s\'\u00e9ffondre. La frustration est quotidienne, intense, parfois spectaculaire.',
+    understanding:[
+      'La frustration \u00e0 12-18 mois est structurelle \u2014 elle vient de l\'\u00e9cart entre ce que le b\u00e9b\u00e9 veut (immense) et ce qu\'il peut (limit\u00e9). Ses intentions se d\u00e9veloppent plus vite que ses capacit\u00e9s. Son vocabulaire se d\u00e9veloppe plus vite que sa production verbale.',
+      'Ross Greene : les crises ne sont pas de la manipulation. Ce sont des preuves que les exigences de la situation d\u00e9passent les ressources disponibles de l\'enfant \u00e0 ce moment-l\u00e0. Stuart Shanker ajoute : un b\u00e9b\u00e9 fatigu\u00e9 ou affam\u00e9 a un seuil de tol\u00e9rance \u00e0 la frustration beaucoup plus bas. La m\u00eame situation peut \u00eatre travers\u00e9e sans crise le matin et provoquer un effondrement avant le repas.',
+      'Le b\u00e9b\u00e9 ne peut pas encore r\u00e9guler seul ses \u00e9motions intenses. Il a besoin d\'un adulte co-r\u00e9gulateur \u2014 quelqu\'un dont le syst\u00e8me nerveux calme sert de r\u00e9gulateur externe. C\'est de la neurologie, pas de la faiblesse.'
+    ],
+    highlight:'La frustration du b\u00e9b\u00e9 n\'est pas contre toi. Ce n\'est pas de la manipulation. C\'est le signe qu\'il a des intentions \u2014 qu\'il veut des choses et cherche \u00e0 les atteindre. Ce que tu peux faire : rester pr\u00e9sent pendant la temp\u00eate sans l\'alimenter et sans la fuir.',
+    action:'La prochaine fois que le b\u00e9b\u00e9 est en crise de frustration, essaie de rester physiquement \u00e0 proximit\u00e9 sans parler beaucoup. Pas de solution, pas de n\u00e9gociation. Juste \u00eatre l\u00e0. Observe combien de temps la crise dure si tu ne l\'alimentes pas.',
+    coParent:'Lequel de vous deux a le plus de mal \u00e0 rester calme face aux crises de frustration ? Nommer \u00e7a sans jugement peut aider \u00e0 se soutenir mutuellement.',
+    sources:['Ross Greene \u2014 The Explosive Child','Stuart Shanker \u2014 Self-Reg','James Gross \u2014 r\u00e9gulation \u00e9motionnelle']},
+
+  {id:42,day:0,domain:'cognitif',filter:'cognitif',
+    title:'Pourquoi partir est si difficile',
+    teaser:'Quitter le parc, arr\u00eater le bain, \u00e9teindre. Chaque transition d\u00e9clenche une r\u00e9sistance intense. Ce qui se passe dans le cerveau \u2014 et ce qui aide.',
+    range:'12\u201430 mois',
+    observation:'Quitter le parc. Arr\u00eater le bain. Partir chez les amis. \u00c9teindre. Chaque fin de quelque chose d\u00e9clenche une r\u00e9sistance intense. Le b\u00e9b\u00e9 ne veut pas partir \u2014 pas parce qu\'il est capricieux, mais parce que quelque chose de r\u00e9el se passe dans son cerveau.',
+    understanding:[
+      'Le cerveau du b\u00e9b\u00e9 de 12-18 mois est profond\u00e9ment engag\u00e9 dans ce qu\'il fait. L\'\u00e9tat de flow \u2014 l\'absorption totale dans une activit\u00e9 \u2014 est plus intense et plus fr\u00e9quent chez le jeune enfant que chez l\'adulte. Interrompre cet \u00e9tat est neurologiquement co\u00fbteux.',
+      'Le b\u00e9b\u00e9 n\'a pas encore de repr\u00e9sentation du futur qui lui permettrait de faire le calcul si je pars maintenant, je reviendrai demain et ce sera bien aussi. Il n\'a acc\u00e8s qu\'au pr\u00e9sent imm\u00e9diat. Partir signifie perdre \u2014 sans garantie de retrouver.',
+      'Daniel Siegel d\u00e9crit les transitions comme des moments de d\u00e9s\u00e9quilibre neural \u2014 le cerveau doit d\u00e9sactiver un mode et en activer un autre. Chez le jeune enfant dont les circuits de r\u00e9gulation sont encore en construction, ce d\u00e9s\u00e9quilibre est particulièrement intense.'
+    ],
+    highlight:'Demander \u00e0 un b\u00e9b\u00e9 de 14 mois de quitter le parc maintenant, c\'est lui demander d\'utiliser des capacit\u00e9s de r\u00e9gulation \u00e9motionnelle qu\'il n\'a pas encore d\u00e9velopp\u00e9es. Ce n\'est pas de la mauvaise volont\u00e9. C\'est du d\u00e9veloppement neurologique en cours.',
+    action:'Aujourd\'hui, choisis une transition difficile habituelle. Annonce-la 5 minutes avant, puis 2 minutes avant, puis 1 minute. Donne un micro-r\u00f4le au b\u00e9b\u00e9 dans la transition. Note si l\'intensit\u00e9 de la r\u00e9sistance est diff\u00e9rente.',
+    coParent:'Est-ce qu\'on g\u00e8re les transitions de la m\u00eame fa\u00e7on \u2014 ou l\'un de nous est plus abrupt et l\'autre plus progressif ?',
+    sources:['Daniel Siegel \u2014 cerveau de l\'enfant','Nancy Eisenberg \u2014 r\u00e9gulation \u00e9motionnelle','Stuart Shanker']},
+
+  {id:43,day:0,domain:'socio',filter:'socio',
+    title:'Il dit non \u00e0 tout. Le "non" comme comp\u00e9tence.',
+    teaser:'Le "non" \u00e0 12-18 mois est l\'une des acquisitions d\u00e9veloppementales les plus importantes de la p\u00e9riode. Pas de l\'opposition \u2014 de la conscience de soi.',
+    range:'12\u201424 mois',
+    observation:'Le b\u00e9b\u00e9 dit non. \u00c0 tout. Tu proposes quelque chose qu\'il aime \u2014 non. Tu lui donnes sa peluche pr\u00e9f\u00e9r\u00e9e \u2014 non. Tu demandes s\'il veut manger \u2014 non (et puis il mange). Le non semble automatique, r\u00e9flexe, parfois m\u00eame joyeux.',
+    understanding:[
+      'Du point de vue cognitif : dire "non" suppose de comprendre qu\'on peut avoir une pr\u00e9f\u00e9rence diff\u00e9rente de celle de l\'adulte, qu\'on peut l\'exprimer, et qu\'elle peut \u00eatre entendue. C\'est de la th\u00e9orie de l\'esprit en action \u2014 la compr\u00e9hension que les esprits peuvent vouloir des choses diff\u00e9rentes.',
+      'Du point de vue du d\u00e9veloppement de l\'identit\u00e9 : le "non" est le premier outil de d\u00e9limitation du soi. L\'enfant qui dit non est en train de d\u00e9finir ce qu\'il est en d\u00e9finissant ce qu\'il n\'est pas, ce qu\'il ne veut pas. C\'est le d\u00e9but de l\'autonomie psychologique. Margaret Mahler d\u00e9crit cette p\u00e9riode comme la phase de pratice \u2014 l\'enfant exp\u00e9rimente son autonomie avec intensit\u00e9.',
+      'Le "non" r\u00e9flexe \u2014 dire non avant m\u00eame de savoir ce qu\'on refuse \u2014 est document\u00e9 comme une phase normale entre 12 et 24 mois. Il repr\u00e9sente un sur-usage de cet outil nouvellement d\u00e9couvert. La ma\u00eetrise vient avec la pratique.'
+    ],
+    highlight:'Un b\u00e9b\u00e9 qui dit non \u00e0 tout n\'est pas en opposition avec toi. Il d\u00e9couvre qu\'il peut avoir un avis distinct du tien \u2014 et que cet avis peut s\'exprimer. C\'est une comp\u00e9tence, pas un probl\u00e8me. Le probl\u00e8me serait un b\u00e9b\u00e9 qui ne dit jamais non.',
+    cultural:{label:'\u00c0 travers les cultures',text:'Le rapport culturel \u00e0 l\'opposition de l\'enfant varie. Dans les cultures \u00e0 forte valorisation de l\'ob\u00e9issance, le "non" de l\'enfant est moins tol\u00e9r\u00e9. Dans les cultures \u00e0 forte valorisation de l\'autonomie individuelle, il est davantage encourag\u00e9. Ce qui est document\u00e9 : supprimer compl\u00e8tement l\'expression du d\u00e9saccord chez le jeune enfant est corr\u00e9l\u00e9 \u00e0 des difficult\u00e9s d\'affirmation de soi \u00e0 l\'\u00e2ge adulte. Le laisser s\'exprimer dans un cadre stable semble produire les meilleurs r\u00e9sultats.'},
+    action:'Pendant une journ\u00e9e, note mentalement combien de fois le b\u00e9b\u00e9 dit non \u2014 et combien de fois ce non est suivi d\'un changement d\'avis spontan\u00e9 sans intervention. Le ratio te dira quelque chose sur la nature de ce "non".',
+    coParent:'Est-ce que le "non" du b\u00e9b\u00e9 nous affecte de la m\u00eame fa\u00e7on \u2014 ou l\'un de nous le vit comme de l\'opposition personnelle ?',
+    sources:['Margaret Mahler \u2014 s\u00e9paration-individuation','Th\u00e9orie de l\'esprit','Bronfenbrenner']},
 ];
 
 const ACTIVITIES=[
@@ -725,6 +838,13 @@ const KEYWORDS={
   34:'jalousie colère émotions secondaires lewis sroufe conscience soi frustration limite',
   35:'doudou objet transitionnel winnicott symbolique odeur séparation espace psychique',
   36:'observer surveiller brazelton états conscience éveil calme nbas pikler gerber global',
+  37:'marche premiers pas tombe chute adolph autonomie motricité verticale cognition',
+  38:'mal blessé tombe bobo douleur réaction parent gerber rie référenciation calme',
+  39:'habiller transition résistance opposition shanker self-reg gerber routine matin',
+  40:'crèche séparation pleure dépôt attachement rituel référente sécure',
+  41:'frustration crise colère structurelle greene shanker ressources régulation neurologie',
+  42:'partir transition difficile parc bain résistance siegel flow temps futur',
+  43:'non opposition autonomie mahler identité séparation individuation théorie esprit',
 };
 
 function searchEntries(q){
@@ -932,7 +1052,7 @@ function renderJournal(){
 
 // ═══ CHAT
 const SYSTEM_PROMPT=(act)=>`Tu es un compagnon de parentalité bienveillant et précis, intégré dans l'app "Petit à Petit".
-Tu réponds à des questions sur une activité spécifique liée au développement de l\'enfant (0-12 mois).
+Tu réponds à des questions sur une activité spécifique liée au développement de l\'enfant (0-18 mois).
 
 ACTIVITÉ EN COURS : ${act.title} (${act.range})
 DOMAINE : ${act.domain}
